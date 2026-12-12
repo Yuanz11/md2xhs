@@ -1,0 +1,45 @@
+*{box-sizing:border-box}
+body{margin:0}
+.serif{font-family:'Noto Serif SC','Noto Serif CJK SC','Source Han Serif SC','Songti SC',serif}
+.sans{font-family:'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','PingFang SC',sans-serif}
+
+/* 内容页 */
+.page{width:1080px;height:1440px;padding:64px 96px 48px;background:#fff;display:flex;flex-direction:column;gap:32px;border-top:12px solid var(--band);color:#1A1A1A;overflow:hidden}
+.content{display:flex;flex-direction:column;gap:20px;font-size:38px;line-height:1.55;font-weight:600;width:888px}
+.content h2{margin:0;font-size:48px;font-weight:900;line-height:1.55}
+.content p{margin:0}
+.mark{background:linear-gradient(transparent 62%,var(--mark) 62%)}
+.li{display:flex;gap:20px}
+.li .n{font-weight:900;color:var(--accent);flex-shrink:0}
+.hl{background:var(--boxbg);border-left:6px solid var(--boxline);padding:24px 32px;display:flex;flex-direction:column;gap:10px}
+.label{font-size:22px;font-weight:700;letter-spacing:2px;line-height:1.4;color:var(--accent)}
+.boxtext{font-size:34px;line-height:1.55}
+.quote{border-left:4px solid #C9C9C9;padding:4px 0 4px 32px;font-size:34px;line-height:1.55;color:#5A5A5A}
+.code{background:#F4F4F2;padding:24px 32px;display:flex;flex-direction:column;gap:10px}
+.code .label{color:#7A7A7A}
+.code pre{margin:0;font-family:'JetBrains Mono','DejaVu Sans Mono','Noto Sans Mono CJK SC','Noto Sans CJK SC',monospace;font-size:28px;line-height:1.5;white-space:pre-wrap;word-break:break-all;font-weight:400;color:#1A1A1A}
+.fig{display:flex;flex-direction:column;gap:12px}
+.fig img{width:100%;height:auto;object-fit:contain;display:block}
+.slot{height:320px;background:#F4F4F2;color:#7A7A7A;font-size:28px;display:flex;align-items:center;justify-content:center;font-weight:400}
+.cap{font-size:26px;line-height:1.5;color:#7A7A7A;font-weight:400}
+
+/* 页脚 */
+.footer{order:99;margin:auto -48px 0;display:flex;justify-content:space-between;align-items:center;height:40px}
+.me{display:flex;align-items:center;gap:12px;font-size:22px;font-weight:500;color:#6A6A6A;letter-spacing:2px}
+.me img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.pg{display:flex;align-items:center;gap:10px;font-size:22px;color:#6A6A6A}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--dot);display:inline-block}
+.sec{font-weight:700;color:var(--accent);letter-spacing:2px}
+.num{font-weight:600}
+
+/* 封面 */
+.cover{width:1080px;height:1440px;padding:96px 96px 88px;background:#fff;border-top:18px solid var(--band);display:flex;flex-direction:column;justify-content:space-between;color:#1A1A1A}
+.chead{display:flex;justify-content:space-between;align-items:baseline}
+.ctag{display:flex;align-items:center;gap:12px;font-size:26px;font-weight:700;color:var(--accent);letter-spacing:4px}
+.ctag .dot{width:12px;height:12px}
+.cno{font-size:26px;font-weight:600;color:#6A6A6A}
+.ctitle{margin:0;font-size:100px;font-weight:900;line-height:1.25}
+.ctitle .mark{background:linear-gradient(transparent 68%,var(--mark) 68%)}
+.cfoot{display:flex;justify-content:space-between;align-items:center}
+.csign{font-size:22px;color:#7A7A7A;letter-spacing:2px;font-weight:400}
+.cfoot img{width:112px;height:112px;border-radius:50%;object-fit:cover}

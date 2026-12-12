@@ -1,0 +1,12 @@
+{
+  "nickname": "你的昵称",
+  "signature": "你的昵称 · 一句话介绍",
+  "avatar": "assets/avatar-placeholder.png",
+  "cover_prefix": "",
+  "sections": {
+    "测评": { "color": "blue" },
+    "技巧": { "color": "yellow" },
+    "拆解": { "color": "purple" },
+    "随笔": { "color": "gray" }
+  }
+}
